@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #3b82f6;
+}
+
+body {
+  margin: 0;
+  font-family: Geist, system-ui, sans-serif;
+  background-color: #111827;
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+/* Light Mode Overrides */
+html.light-mode body {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+}
+
+html.light-mode .bg-gradient-to-br.from-gray-900.via-black.to-gray-800,
+html.light-mode .from-gray-900.via-black.to-gray-800 {
+  background-image: linear-gradient(to bottom right, #ffffff, #f1f5f9, #e2e8f0) !important;
+  color: #0f172a !important;
+}
+
+html.light-mode .text-white {
+  color: #0f172a !important;
+}
+
+html.light-mode .text-gray-300, html.light-mode .text-gray-400 {
+  color: #475569 !important;
+}
+
+html.light-mode .bg-black\/40 {
+  background-color: rgba(255, 255, 255, 0.7) !important;
+}
+
+html.light-mode .bg-black\/20 {
+  background-color: rgba(255, 255, 255, 0.5) !important;
+}
+
+html.light-mode .bg-gray-800\/50 {
+  background-color: rgba(248, 250, 252, 0.8) !important;
+}
+
+html.light-mode .bg-gray-800 {
+  background-color: #ffffff !important;
+}
+
+html.light-mode .bg-gray-900 {
+  background-color: #f1f5f9 !important;
+}
+
+html.light-mode .border-gray-600\/30,
+html.light-mode .border-white\/30,
+html.light-mode .border-white\/10 {
+  border-color: rgba(0, 0, 0, 0.1) !important;
+}
+
+html.light-mode .from-gray-800 {
+  --tw-gradient-from: #ffffff !important;
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to) !important;
+}
+
+html.light-mode .to-gray-900 {
+  --tw-gradient-to: #f1f5f9 !important;
+}
+
+html.light-mode .from-black\/90 {
+  --tw-gradient-from: rgba(255, 255, 255, 0.95) !important;
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to) !important;
+}
+html.light-mode .via-black\/30 {
+  --tw-gradient-stops: var(--tw-gradient-from), rgba(255, 255, 255, 0.4), var(--tw-gradient-to) !important;
+}
+
+html.light-mode .bg-white\/5, html.light-mode .bg-white\/10, html.light-mode .bg-white\/20 {
+  background-color: rgba(0, 0, 0, 0.05) !important;
+}
+
+html.light-mode input, html.light-mode textarea {
+  color: #0f172a !important;
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+}
+
+/* Fix specific Home page texts fading out or looking bad on white */
+html.light-mode .opacity-90 {
+  opacity: 1 !important;
+  color: #334155 !important;
+}
+
+html.light-mode .text-white\/90 {
+  color: #1e293b !important;
+}
+
+html.light-mode .text-white\/70,
+html.light-mode .text-white\/60,
+html.light-mode .text-white\/50,
+html.light-mode .text-white\/40,
+html.light-mode .text-white\/30,
+html.light-mode .text-white\/20,
+html.light-mode .text-white\/10 {
+  color: #475569 !important;
+}
+
